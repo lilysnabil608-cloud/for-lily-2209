@@ -1529,8 +1529,8 @@ async function translate(x,st,cp,b){
   });
 }
 function secretCard(x){
-  var sealed=(x.locked!==false)&&!isPast(x.date);
   var due=sheetDate(x.date);
+  var sealed=!!due&&!isPast(x.date)&&(x.locked!==false);
   var c=el('div','secret'+(sealed?' locked':''));
   var hd=el('div','shd');
   var tw=el('span','stitle');
@@ -1621,15 +1621,17 @@ function render(d){
       return db-da;
     }).forEach(function(x,i){
       var due=sheetDate(x.date),past=isPast(x.date);
-      var sealed=(x.locked!==false)&&!(past&&x.text);
+      var sealed=!!due&&!past&&(x.locked!==false);
       var it=el('div','envelope'+(sealed?' locked':' tap'));
       it.setAttribute('data-rv','');it.style.setProperty('--d',(i*60)+'ms');
       var hd=el('div','hd');
       hd.appendChild(el('span','flap',sealed?'✧':'✉'));
       var tx=el('span');
-      tx.appendChild(el('b',null,x.title||'A message'));
+      var ttl=(x.title||'').trim();
+      if(!ttl){var w=(x.text||'').trim().split(/\s+/).slice(0,7).join(' ');ttl=w?(w+(w.split(' ').length>=7?'…':'')):'A message';}
+      tx.appendChild(el('b',null,ttl));
       if(due)tx.appendChild(el('small','sdate',fmtDate(due)));
-      tx.appendChild(el('small',null,sealed?'Sealed for now':'Open whenever you need it'));
+      tx.appendChild(el('small',null,sealed?'Sealed for now':(due?'Open now':'Open whenever you need it')));
       hd.appendChild(tx);
       var ch=document.createElementNS('http://www.w3.org/2000/svg','svg');
       ch.setAttribute('viewBox','0 0 24 24');ch.setAttribute('width','18');ch.setAttribute('height','18');
