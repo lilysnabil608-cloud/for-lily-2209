@@ -71,10 +71,10 @@ p{margin:0}
 }
 
 /* ---------- gate ---------- */
-#gate{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;overflow-y:auto;padding:max(24px,env(safe-area-inset-top)) 18px max(24px,env(safe-area-inset-bottom))}
+#gate{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:max(24px,env(safe-area-inset-top)) 18px max(24px,env(safe-area-inset-bottom))}
 #gate.gone{opacity:0;pointer-events:none;transform:scale(1.04);transition:opacity .85s var(--ease),transform 1.1s var(--ease)}
 .gate-card{
-  position:relative;width:100%;max-width:420px;border-radius:30px;padding:34px 26px 28px;
+  position:relative;margin:auto;width:100%;max-width:420px;border-radius:30px;padding:34px 26px 28px;
   box-shadow:var(--sh2),inset 0 1px 0 rgba(255,255,255,.95);
   animation:riseIn .9s var(--ease) both;
 }
@@ -416,6 +416,9 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;heigh
 html.still [data-rv]{opacity:1!important;transform:none!important;transition:none!important}
 html.still .hero__img img{animation:none}
 html.still .seal{animation:none}
+html.still .gate-card{animation:none!important}
+html.still .view.on{animation:none!important}
+html.still .step.on{animation:none!important}
 .petal{position:fixed;top:-30px;z-index:1;pointer-events:none;font-size:16px;opacity:0;animation:fall linear forwards}
 @keyframes fall{0%{opacity:0;transform:translateY(0) rotate(0)}12%{opacity:.85}100%{opacity:0;transform:translateY(110vh) rotate(220deg)}}
 .heart{position:fixed;bottom:-40px;z-index:62;pointer-events:none;opacity:.9;animation:rise linear forwards}
