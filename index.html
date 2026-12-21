@@ -1299,7 +1299,7 @@ $('go2').onclick=async function(){
 function enterApp(d){
   var hi=(d&&d.hiName)?d.hiName:($('hiName').textContent||'love');
   $('hiHero').textContent=hi||'love';
-  $('ava').textContent=(hi||'♥').trim().charAt(0).toUpperCase()||'♥';
+  $('ava').textContent='L';
   document.body.style.overflow='';
   $('gate').classList.add('gone');
   setTimeout(function(){$('gate').style.display='none';},950);
