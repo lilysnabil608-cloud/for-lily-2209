@@ -837,22 +837,22 @@ html.t-s .topbar.solid .brandmark .bm{background:linear-gradient(140deg,#c42759,
 html.t-s[data-theme="dark"]{
   /* accent */
   --green:#c42759; --green-lt:#c42759; --green-mist:#c3c3c3;
-  --rose:#c42759; --rose-d:#a81e48; --gold:#c42759; --lilac:#550416;
+  --rose:#c42759; --rose-d:#c42759; --gold:#c42759; --lilac:#550416;
   --crimson:#c42759; --wine:#550416; --obsidian:#2c0107;
   /* the second dark tone */
-  --navy:#550416; --navy-2:#550416; --navy-3:#22010a; --navy-soft:#4a0713;
+  --navy:#550416; --navy-2:#550416; --navy-3:#550416; --navy-soft:#550416;
   /* type on the dark ground */
   --ink:#d8d6d7; --ink2:#c3c3c3; --sub:#ababab;
   /* surfaces: the grey card */
-  --bg:#2c0107; --soft:#33010a; --paper:#2c0107;
+  --bg:#2c0107; --soft:#2c0107; --paper:#2c0107;
   --surface:#d8d6d7; --surface-2:#c3c3c3;
   --line:rgba(85,4,22,.14); --glass:rgba(216,214,215,.95);
   /* on-card type */
   --card:#d8d6d7; --card-2:#c3c3c3;
   --card-ink:#550416; --card-voice:#c42759; --card-meta:rgba(85,4,22,.74);
-  --veil:linear-gradient(180deg,rgba(12,0,3,.84) 0%,rgba(85,4,22,.44) 32%,rgba(24,1,6,.90) 74%,#2c0107 100%);
-  --card-veil:linear-gradient(178deg,rgba(12,0,3,.14) 0%,rgba(60,3,16,.55) 42%,rgba(24,1,6,.95) 100%);
-  --band:radial-gradient(120% 130% at 82% 0%,#7a0a20 0%,#550416 46%,#22010a 100%);
+  --veil:linear-gradient(180deg,rgba(10,0,2,.84) 0%,rgba(26,1,6,.42) 32%,rgba(20,1,4,.90) 74%,#2c0107 100%);
+  --card-veil:linear-gradient(178deg,rgba(10,0,2,.14) 0%,rgba(26,1,6,.52) 42%,rgba(20,1,4,.95) 100%);
+  --band:linear-gradient(180deg,#550416 0%,#550416 100%);
   --sh-sm:0 1px 2px rgba(0,0,0,.45),0 12px 26px -18px rgba(0,0,0,.75);
   --sh-md:0 2px 8px rgba(0,0,0,.5),0 28px 54px -30px rgba(0,0,0,.85);
   --sh-lg:0 1px 0 rgba(255,255,255,.30) inset,0 44px 100px -50px rgba(0,0,0,.95);
@@ -864,13 +864,15 @@ html.t-s[data-theme="dark"] body::before{
   background:
     radial-gradient(52% 36% at 4% -6%,rgba(85,4,22,.55),transparent 60%),
     radial-gradient(42% 30% at 100% 4%,rgba(85,4,22,.30),transparent 58%),
-    linear-gradient(180deg,#2f0108 0%,#2c0107 48%,#250105 100%);
+    linear-gradient(180deg,#2c0107 0%,#2c0107 52%,#2c0107 100%);
 }
 html.t-s[data-theme="dark"] body::after{background-image:radial-gradient(rgba(216,214,215,.055) 1px,transparent 1px)}
 html.t-s[data-theme="dark"] .sect-band::before{background:linear-gradient(180deg,rgba(85,4,22,0),rgba(85,4,22,.26) 18%,rgba(85,4,22,.26) 82%,rgba(85,4,22,0))}
 html.t-s[data-theme="dark"] .sect-band::after{background:rgba(196,39,89,.10)}
 html.t-s[data-theme="dark"] .rule{background:linear-gradient(90deg,transparent,rgba(216,214,215,.16),transparent)}
 html.t-s[data-theme="dark"] .eyebrow{color:#c3c3c3}
+html.t-s[data-theme="dark"] .sect-hd p{color:#c3c3c3}
+html.t-s[data-theme="dark"] .sect-hd::after{background:linear-gradient(90deg,#c42759,rgba(196,39,89,0))}
 html.t-s[data-theme="dark"] .eyebrow::before{background:#797878}
 html.t-s[data-theme="dark"] .aurora{background:radial-gradient(circle,rgba(196,39,89,.30),rgba(85,4,22,.18) 55%,transparent 72%);opacity:.55}
 html.t-s[data-theme="dark"] .aurora.b{background:radial-gradient(circle,rgba(85,4,22,.42),rgba(196,39,89,.10) 60%,transparent 74%);opacity:.5}
@@ -878,7 +880,7 @@ html.t-s[data-theme="dark"] #prog{background:linear-gradient(90deg,#550416,#c427
 
 /* ---------- the stats plate: grey card on the hero ---------- */
 html.t-s[data-theme="dark"] .stats{
-  background:linear-gradient(168deg,#dedcdd 0%,#d8d6d7 58%,#d0cecf 100%);
+  background:#d8d6d7;
   border:1px solid rgba(85,4,22,.10);
   box-shadow:0 2px 8px rgba(0,0,0,.5),0 34px 66px -32px rgba(0,0,0,.9);
 }
@@ -891,7 +893,7 @@ html.t-s[data-theme="dark"] .stat+.stat::before{background:linear-gradient(180de
 
 /* ---------- today's note: the card's voice ---------- */
 html.t-s[data-theme="dark"] .note{
-  background:linear-gradient(158deg,#dedcdd 0%,#d8d6d7 60%,#d1cfd0 100%);
+  background:#d8d6d7;
   border:1px solid rgba(85,4,22,.10);
   box-shadow:0 2px 8px rgba(0,0,0,.45),0 34px 70px -34px rgba(0,0,0,.9);
 }
@@ -928,7 +930,7 @@ html.t-s[data-theme="dark"] .envelope .hd .sdate{color:rgba(85,4,22,.60)}
 html.t-s[data-theme="dark"] .envelope .bd{color:#550416}
 html.t-s[data-theme="dark"] .envelope .chev{color:#797878}
 html.t-s[data-theme="dark"] .envelope .flap{
-  background:linear-gradient(150deg,#60051b 0%,#550416 100%);color:#d8d6d7;
+  background:linear-gradient(150deg,#550416 0%,#550416 100%);color:#d8d6d7;
   border:1px solid rgba(85,4,22,.28);box-shadow:0 10px 22px -16px rgba(0,0,0,.6);
 }
 html.t-s[data-theme="dark"] .envelope.locked{opacity:.82}
@@ -944,18 +946,18 @@ html.t-s[data-theme="dark"] .secret .shd .stitle .sdate{color:rgba(85,4,22,.58)}
 html.t-s[data-theme="dark"] .cipher{background:#c3c3c3;border:1px solid rgba(85,4,22,.12);color:#550416}
 html.t-s[data-theme="dark"] .cipher.plain{color:#550416}
 html.t-s[data-theme="dark"] .secret.locked .cipher{color:rgba(85,4,22,.42)}
-html.t-s[data-theme="dark"] .secret .btn{background:linear-gradient(135deg,#c42759,#a81e48);color:#fff;box-shadow:0 16px 30px -18px rgba(196,39,89,.9)}
+html.t-s[data-theme="dark"] .secret .btn{background:linear-gradient(135deg,#c42759,#c42759);color:#fff;box-shadow:0 16px 30px -18px rgba(196,39,89,.9)}
 html.t-s[data-theme="dark"] .empty{background:#d8d6d7;border:1px solid rgba(85,4,22,.10);color:var(--card-meta)}
 
 /* ---------- moments and films ---------- */
-html.t-s[data-theme="dark"] .plate{background:#22010a;border:1px solid rgba(216,214,215,.12);box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
+html.t-s[data-theme="dark"] .plate{background:#2c0107;border:1px solid rgba(216,214,215,.12);box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
 html.t-s[data-theme="dark"] .plate .ph,html.t-s[data-theme="dark"] .shot .ph{color:rgba(216,214,215,.35)}
-html.t-s[data-theme="dark"] .shot{background:#22010a}
+html.t-s[data-theme="dark"] .shot{background:#2c0107}
 html.t-s[data-theme="dark"] .fcard{background:#d8d6d7;border:1px solid rgba(85,4,22,.10);box-shadow:0 2px 8px rgba(0,0,0,.42),0 22px 44px -28px rgba(0,0,0,.85)}
 html.t-s[data-theme="dark"] .fcap{color:#550416;border-top:1px solid rgba(85,4,22,.12)}
-html.t-s[data-theme="dark"] .fbox{background:#3d0510}
+html.t-s[data-theme="dark"] .fbox{background:#2c0107}
 html.t-s[data-theme="dark"] #lb{background:rgba(18,0,4,.97)}
-html.t-s[data-theme="dark"] .fs{background:#3d0510}
+html.t-s[data-theme="dark"] .fs{background:#2c0107}
 html.t-s[data-theme="dark"] .fs.cur{border-color:#c42759}
 
 /* ---------- dock and player ---------- */
@@ -965,7 +967,7 @@ html.t-s[data-theme="dark"] #dock{
 }
 html.t-s[data-theme="dark"] #dock button{color:rgba(85,4,22,.68)}
 html.t-s[data-theme="dark"] #dock button.on{
-  background:linear-gradient(135deg,#c42759,#b21f4e);color:#fff;
+  background:linear-gradient(135deg,#c42759,#c42759);color:#fff;
   box-shadow:0 18px 36px -20px rgba(196,39,89,.95),inset 0 1px 0 rgba(255,255,255,.22);
 }
 html.t-s[data-theme="dark"] #player{
@@ -976,7 +978,7 @@ html.t-s[data-theme="dark"] #ptitle{color:#550416}
 html.t-s[data-theme="dark"] #partist{color:rgba(85,4,22,.62)}
 html.t-s[data-theme="dark"] #pbar{color:rgba(85,4,22,.62)}
 html.t-s[data-theme="dark"] #pdisc{background:conic-gradient(from 0deg,#c42759,#550416,#c3c3c3,#c42759)}
-html.t-s[data-theme="dark"] .pb{background:linear-gradient(135deg,#c42759,#a81e48);color:#fff;box-shadow:0 10px 20px -14px rgba(196,39,89,.95)}
+html.t-s[data-theme="dark"] .pb{background:linear-gradient(135deg,#c42759,#c42759);color:#fff;box-shadow:0 10px 20px -14px rgba(196,39,89,.95)}
 html.t-s[data-theme="dark"] .pc{color:#c42759;background:rgba(196,39,89,.12)}
 html.t-s[data-theme="dark"] #plist{border-top-color:rgba(85,4,22,.14)}
 html.t-s[data-theme="dark"] .sitem{color:#550416}
@@ -989,7 +991,7 @@ html.t-s[data-theme="dark"] input[type=range]::-webkit-slider-thumb{background:#
 
 /* ---------- the gate ---------- */
 html.t-s[data-theme="dark"] .gate-card{
-  background:linear-gradient(170deg,#dedcdd 0%,#d8d6d7 55%,#d0cecf 100%);
+  background:#d8d6d7;
   border:1px solid rgba(85,4,22,.10);
   box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 50px 110px -50px rgba(0,0,0,.95);
 }
@@ -999,17 +1001,17 @@ html.t-s[data-theme="dark"] .gate-card .lede{color:var(--card-meta)}
 html.t-s[data-theme="dark"] .gate-card .eyebrow{color:rgba(85,4,22,.62)}
 html.t-s[data-theme="dark"] .gate-card .eyebrow::before{background:rgba(85,4,22,.45)}
 html.t-s[data-theme="dark"] .gate-card .dots i{background:rgba(85,4,22,.20)}
-html.t-s[data-theme="dark"] .seal{background:linear-gradient(140deg,#c42759,#a81e48);color:#fff;box-shadow:0 20px 40px -22px rgba(196,39,89,.9)}
+html.t-s[data-theme="dark"] .seal{background:linear-gradient(140deg,#c42759,#c42759);color:#fff;box-shadow:0 20px 40px -22px rgba(196,39,89,.9)}
 html.t-s[data-theme="dark"] .field input{background:#c3c3c3;border:1px solid rgba(85,4,22,.16);color:#550416}
 html.t-s[data-theme="dark"] .field input::placeholder{color:rgba(85,4,22,.48)}
-html.t-s[data-theme="dark"] .field input:focus{background:#dedcdd;border-color:#c42759;box-shadow:0 0 0 4px rgba(196,39,89,.18)}
+html.t-s[data-theme="dark"] .field input:focus{background:#d8d6d7;border-color:#c42759;box-shadow:0 0 0 4px rgba(196,39,89,.18)}
 html.t-s[data-theme="dark"] .quote{background:#c3c3c3;border:1px solid rgba(85,4,22,.10);color:#550416}
 html.t-s[data-theme="dark"] .quote::before{color:#c42759}
-html.t-s[data-theme="dark"] .btn{background:linear-gradient(135deg,#c42759,#a81e48);color:#fff;box-shadow:0 20px 40px -22px rgba(196,39,89,.9)}
+html.t-s[data-theme="dark"] .btn{background:linear-gradient(135deg,#c42759,#c42759);color:#fff;box-shadow:0 20px 40px -22px rgba(196,39,89,.9)}
 html.t-s[data-theme="dark"] .btn-ghost{background:rgba(85,4,22,.07);border:1px solid rgba(85,4,22,.16);color:#550416}
 html.t-s[data-theme="dark"] .dots i{background:rgba(85,4,22,.20)}
-html.t-s[data-theme="dark"] .dots i.on{background:linear-gradient(90deg,#c42759,#a81e48)}
-html.t-s[data-theme="dark"] .err{color:#8a1238}
+html.t-s[data-theme="dark"] .dots i.on{background:linear-gradient(90deg,#c42759,#c42759)}
+html.t-s[data-theme="dark"] .err{color:#c42759}
 html.t-s[data-theme="dark"] .hint{color:rgba(85,4,22,.62)}
 
 /* ---------- the top bar: the second dark tone ---------- */
@@ -1018,17 +1020,17 @@ html.t-s[data-theme="dark"] .topbar.solid{
   box-shadow:0 18px 50px -34px rgba(0,0,0,.95),0 1px 0 rgba(196,39,89,.35);
 }
 html.t-s[data-theme="dark"] .topbar.solid .brandmark{color:#d8d6d7}
-html.t-s[data-theme="dark"] .topbar.solid .brandmark .bm{background:linear-gradient(140deg,#c42759,#a81e48);color:#fff;box-shadow:none}
+html.t-s[data-theme="dark"] .topbar.solid .brandmark .bm{background:linear-gradient(140deg,#c42759,#c42759);color:#fff;box-shadow:none}
 html.t-s[data-theme="dark"] .topbar.solid .avatar,
 html.t-s[data-theme="dark"] .topbar.solid .theme-btn{background:rgba(216,214,215,.12);border-color:rgba(216,214,215,.24);color:#d8d6d7;box-shadow:none}
 html.t-s[data-theme="dark"] .topbar:not(.solid) .avatar{background:rgba(216,214,215,.18);border-color:rgba(216,214,215,.45);color:#fff}
 
 /* ---------- hero accents ---------- */
-html.t-s[data-theme="dark"] .hero{background:#22010a}
-html.t-s[data-theme="dark"] .hero__img{background:linear-gradient(160deg,#3d0510,#22010a)}
+html.t-s[data-theme="dark"] .hero{background:#2c0107}
+html.t-s[data-theme="dark"] .hero__img{background:linear-gradient(160deg,#2c0107,#2c0107)}
 html.t-s[data-theme="dark"] .hero__img::before{background:radial-gradient(80% 58% at 18% 104%,rgba(196,39,89,.26),transparent 62%)}
 html.t-s[data-theme="dark"] .hero__hi em{
-  background:linear-gradient(100deg,#ffffff 0%,#f3d3de 34%,#c42759 72%,#a81e48 100%);
+  background:linear-gradient(100deg,#ffffff 0%,#d8d6d7 42%,#c42759 100%);
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
   filter:drop-shadow(0 4px 18px rgba(196,39,89,.35));
 }
@@ -1036,6 +1038,29 @@ html.t-s[data-theme="dark"] .hero__eyebrow::before{
   box-shadow:0 0 0 5px rgba(196,39,89,.20),0 0 22px 4px rgba(196,39,89,.45);
 }
 html.t-s[data-theme="dark"] .cue::after{background:linear-gradient(180deg,transparent,#c42759)}
+
+/* ---------- dark parity: keep the light theme's new properties out of dark ---------- */
+html.t-s[data-theme="dark"] .field input{box-shadow:none}
+html.t-s[data-theme="dark"] .quote{box-shadow:none}
+html.t-s[data-theme="dark"] .cipher{box-shadow:none}
+html.t-s[data-theme="dark"] .btn:active{box-shadow:inset 3px 3px 9px rgba(0,0,0,.30)}
+html.t-s[data-theme="dark"] .tile:active{box-shadow:inset 3px 3px 9px rgba(0,0,0,.38)}
+html.t-s[data-theme="dark"] #dock button.on svg{color:#fff}
+html.t-s[data-theme="dark"] .secret .btn:active{box-shadow:inset 3px 3px 9px rgba(0,0,0,.30)}
+
+/* ============ PASS 2 — one wine tone, palette proportions (no elevation change on dark) ============ */
+html.t-s[data-theme="dark"] .sect-band::before{background:linear-gradient(180deg,rgba(85,4,22,0) 0%,rgba(85,4,22,.85) 22%,rgba(85,4,22,.85) 78%,rgba(85,4,22,0) 100%)}
+html.t-s[data-theme="dark"] .sect-band::after{background:rgba(196,39,89,.14)}
+html.t-s[data-theme="dark"] .aurora{background:radial-gradient(circle,rgba(196,39,89,.22),rgba(85,4,22,.16) 55%,transparent 72%);opacity:.5}
+html.t-s[data-theme="dark"] .aurora.b{background:radial-gradient(circle,rgba(85,4,22,.55),rgba(196,39,89,.08) 60%,transparent 74%);opacity:.55}
+html.t-s[data-theme="dark"] .hero__img::before{background:radial-gradient(80% 58% at 18% 104%,rgba(20,1,4,.55),transparent 64%)}
+html.t-s[data-theme="dark"] .hero__img::after{background:linear-gradient(180deg,rgba(44,1,7,.35) 0%,rgba(44,1,7,.10) 40%,#2c0107 100%)}
+html.t-s[data-theme="dark"] .note::before{background:linear-gradient(90deg,#c42759,rgba(196,39,89,0))}
+html.t-s[data-theme="dark"] .stats::before{background:linear-gradient(90deg,transparent,rgba(196,39,89,.9),transparent)}
+/* photo captions: neutral, no navy */
+html.t-s[data-theme="dark"] .shot .cap{background:linear-gradient(180deg,rgba(20,1,4,0),rgba(20,1,4,.92))}
+/* hero photo stays its own colour, only a neutral darkening for the type */
+html.t-s[data-theme="dark"] .hero__img::before{background:radial-gradient(80% 58% at 18% 104%,rgba(20,1,4,.55),transparent 64%)}
 
 /* ---------- light: clean whites, deeper lift, wine carries more ---------- */
 html.t-s .sect-band::before{background:linear-gradient(180deg,rgba(250,247,248,0),rgba(250,247,248,.96) 18%,rgba(247,243,244,.96) 82%,rgba(250,247,248,0))}
@@ -1057,6 +1082,357 @@ html.t-s .sect-hd::after{background:linear-gradient(90deg,#c42759,rgba(196,39,89
 
 
 html.t-s .tb-right{display:flex;align-items:center;gap:9px}
+
+/* =====================================================================
+   LIGHT — soft UI. One grey ground, cards pressed out of it with a
+   paired light and dark shadow plus a hairline bevel (light from the
+   top left), and every word in the deep wine #550416.
+   ===================================================================== */
+html.t-s{
+  /* surfaces: grey and off-white only, never stark white */
+  --bg:#e9e7e8; --paper:#e9e7e8; --soft:#e4e2e3;
+  --surface:#eeeced; --surface-2:#e4e2e3;
+  --line:rgba(85,4,22,.08); --glass:rgba(238,236,237,.93);
+  /* type: the deep wine */
+  --ink:#550416; --ink2:rgba(85,4,22,.82); --sub:rgba(85,4,22,.58);
+  --navy:#550416; --navy-2:#550416; --navy-3:#3d0510;
+  --rose:#c42759; --rose-d:#550416; --gold:#c42759; --lilac:#550416;
+  --green:#c42759; --green-lt:#c42759; --green-mist:rgba(85,4,22,.55);
+  --crimson:#c42759; --wine:#550416;
+  /* the neumorphic pair: light top-left, dark bottom-right */
+  --nm-l:rgba(255,255,255,.95);
+  --nm-d:rgba(85,4,22,.13);
+  --sh-sm:-6px -6px 14px var(--nm-l),8px 10px 20px var(--nm-d),0 1px 2px rgba(85,4,22,.05),
+          inset 0 1px 0 rgba(255,255,255,.90),inset 1px 0 0 rgba(255,255,255,.55),
+          inset 0 -1px 0 rgba(85,4,22,.07),inset -1px 0 0 rgba(85,4,22,.04);
+  --sh-md:-9px -9px 22px var(--nm-l),13px 16px 34px var(--nm-d),0 2px 4px rgba(85,4,22,.05),
+          inset 0 1px 0 rgba(255,255,255,.92),inset 1px 0 0 rgba(255,255,255,.60),
+          inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh-lg:-13px -13px 30px rgba(255,255,255,.96),18px 24px 48px rgba(85,4,22,.13),0 3px 6px rgba(85,4,22,.05),
+          inset 0 1px 0 rgba(255,255,255,.95),inset 1px 0 0 rgba(255,255,255,.62),
+          inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh-xl:-18px -18px 40px rgba(255,255,255,.97),24px 32px 64px rgba(85,4,22,.15),0 4px 8px rgba(85,4,22,.05),
+          inset 0 1px 0 rgba(255,255,255,.95),inset 1px 0 0 rgba(255,255,255,.65),
+          inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh1:var(--sh-sm); --sh2:var(--sh-md); --sh3:var(--sh-lg);
+  --card-g:linear-gradient(160deg,#f1eff0 0%,#e9e7e8 56%,#e5e3e4 100%);
+  --veil:linear-gradient(180deg,rgba(24,20,22,.76) 0%,rgba(30,26,28,.28) 26%,rgba(22,18,20,.60) 60%,rgba(20,16,18,.88) 88%,#1b1719 100%);
+}
+
+/* the ground: one soft grey, gently lit from the top left */
+html.t-s body::before{
+  background:
+    radial-gradient(64% 46% at 18% -4%,rgba(255,255,255,.55),transparent 62%),
+    radial-gradient(50% 38% at 100% 6%,rgba(255,255,255,.30),transparent 60%),
+    linear-gradient(180deg,#eceaeb 0%,#e8e6e7 56%,#e3e1e2 100%);
+}
+html.t-s body::after{background-image:radial-gradient(rgba(85,4,22,.045) 1px,transparent 1px)}
+html.t-s .sect-band::before{background:linear-gradient(180deg,rgba(233,231,232,0),rgba(230,228,229,.85) 18%,rgba(230,228,229,.85) 82%,rgba(233,231,232,0))}
+html.t-s .sect-band::after{background:rgba(196,39,89,.07)}
+html.t-s .rule{background:linear-gradient(90deg,transparent,rgba(85,4,22,.14),transparent)}
+html.t-s .aurora{background:radial-gradient(circle,rgba(196,39,89,.10),rgba(85,4,22,.05) 55%,transparent 72%);opacity:.5}
+html.t-s .aurora.b{background:radial-gradient(circle,rgba(85,4,22,.08),rgba(196,39,89,.04) 60%,transparent 74%);opacity:.45}
+
+/* section type */
+html.t-s .eyebrow{color:rgba(85,4,22,.58)}
+html.t-s .eyebrow::before{background:linear-gradient(90deg,#c42759,rgba(196,39,89,.25))}
+html.t-s .sect-hd p{color:rgba(85,4,22,.62)}
+html.t-s .sect-hd::after{background:linear-gradient(90deg,#c42759,rgba(196,39,89,0))}
+
+/* the stats plate: a slab pressed out over the photo */
+html.t-s .stats{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:var(--sh-lg);
+}
+html.t-s .stats::before{background:linear-gradient(90deg,transparent,rgba(196,39,89,.55),transparent)}
+html.t-s .stats::after{background:radial-gradient(60% 100% at 50% 120%,rgba(85,4,22,.05),transparent 70%)}
+html.t-s .stat b{color:#550416}
+html.t-s .stat span{color:rgba(85,4,22,.58)}
+html.t-s .stat.cd b{color:#550416}
+html.t-s .stat+.stat::before{background:linear-gradient(180deg,transparent,rgba(85,4,22,.12),transparent)}
+
+/* today's note */
+html.t-s .note{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:var(--sh-md);
+}
+html.t-s .note::before{background:linear-gradient(90deg,#c42759,rgba(196,39,89,0))}
+html.t-s .note .tag{color:rgba(85,4,22,.58)}
+html.t-s .note .body{color:#550416}
+
+/* the letter */
+html.t-s .letter{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.55);color:#550416;box-shadow:var(--sh-md);
+}
+html.t-s .letter::first-letter{color:#c42759}
+
+/* explore tiles */
+html.t-s .tile{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.5);box-shadow:var(--sh-sm);
+}
+html.t-s .tile .ic{
+  background:linear-gradient(150deg,#e6e4e5,#efeced)!important;color:#c42759;
+  box-shadow:inset 2px 2px 5px rgba(85,4,22,.10),inset -2px -2px 5px rgba(255,255,255,.85);
+}
+html.t-s .tile .tx b{color:#550416}
+html.t-s .tile .tx span{color:rgba(85,4,22,.60)}
+html.t-s .tile .go{color:#c42759}
+html.t-s .tile:hover{border-color:rgba(255,255,255,.75)}
+html.t-s .tile:active{transform:translateY(0);box-shadow:inset 3px 3px 8px rgba(85,4,22,.10),inset -3px -3px 8px rgba(255,255,255,.9)}
+
+/* envelopes */
+html.t-s .envelope{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.55);box-shadow:var(--sh-sm);
+}
+html.t-s .envelope .flap{
+  background:linear-gradient(150deg,#d42c62 0%,#c42759 58%,#ab1f4c 100%);color:#fff;
+  border:0;box-shadow:-3px -3px 8px rgba(255,255,255,.6),5px 7px 14px rgba(196,39,89,.34);
+}
+html.t-s .envelope.locked .flap{
+  background:linear-gradient(150deg,#e6e4e5,#efeded);color:rgba(85,4,22,.45);
+  box-shadow:inset 2px 2px 5px rgba(85,4,22,.09),inset -2px -2px 5px rgba(255,255,255,.85);
+}
+html.t-s .envelope .hd b{color:#550416}
+html.t-s .envelope .hd small{color:rgba(85,4,22,.60)}
+html.t-s .envelope .hd .sdate{color:rgba(85,4,22,.50)}
+html.t-s .envelope .bd{color:rgba(85,4,22,.86)}
+html.t-s .envelope .chev{color:rgba(196,39,89,.50)}
+
+/* sealed messages */
+html.t-s .secret{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.55);color:#550416;box-shadow:var(--sh-md);
+}
+html.t-s .secret::before{background:radial-gradient(70% 60% at 100% 0,rgba(196,39,89,.10),transparent 60%)}
+html.t-s .secret .shd b{color:#550416}
+html.t-s .secret .shd span{color:rgba(85,4,22,.50)}
+html.t-s .secret .shd .stitle .sdate{color:rgba(85,4,22,.50)}
+html.t-s .cipher{
+  background:#e4e2e3;border:1px solid rgba(255,255,255,.5);color:#550416;
+  box-shadow:inset 3px 3px 8px rgba(85,4,22,.10),inset -3px -3px 8px rgba(255,255,255,.85);
+}
+html.t-s .cipher.plain{color:#550416}
+html.t-s .secret.locked .cipher{color:rgba(85,4,22,.38)}
+html.t-s .secret .btn{background:linear-gradient(150deg,#5e0419,#550416);color:#f2f0f1;box-shadow:-4px -4px 10px rgba(255,255,255,.6),6px 8px 18px rgba(85,4,22,.25)}
+html.t-s .empty{
+  background:var(--card-g);border:1px solid rgba(255,255,255,.5);
+  color:rgba(85,4,22,.58);box-shadow:var(--sh-sm);
+}
+
+/* moments and films */
+html.t-s .plate{background:#e4e2e3;border:1px solid rgba(255,255,255,.5);box-shadow:var(--sh-md)}
+html.t-s .plate .ph,html.t-s .shot .ph{color:rgba(85,4,22,.28)}
+html.t-s .shot{background:#e4e2e3;box-shadow:var(--sh-sm)}
+html.t-s .fcard{background:var(--card-g);border:1px solid rgba(255,255,255,.5);box-shadow:var(--sh-md)}
+html.t-s .fcap{color:rgba(85,4,22,.82);border-top:1px solid rgba(85,4,22,.07)}
+html.t-s .fbox{background:#e4e2e3}
+
+/* dock and player: floating slabs */
+html.t-s #dock{
+  background:rgba(238,236,237,.95);border:1px solid rgba(255,255,255,.6);
+  box-shadow:-8px -8px 20px rgba(255,255,255,.9),12px 16px 34px rgba(85,4,22,.16),
+             inset 0 1px 0 rgba(255,255,255,.85),inset 1px 0 0 rgba(255,255,255,.5);
+}
+html.t-s #dock button{color:rgba(196,39,89,.58)}
+html.t-s #dock button.on{
+  background:linear-gradient(150deg,#e6e4e5,#efeced);color:#550416;
+  box-shadow:inset 3px 3px 7px rgba(85,4,22,.11),inset -3px -3px 7px rgba(255,255,255,.9);
+}
+html.t-s #dock button.on svg{color:#c42759}
+html.t-s #player{
+  background:rgba(238,236,237,.96);border:1px solid rgba(255,255,255,.6);
+  box-shadow:-6px -6px 16px rgba(255,255,255,.9),10px 14px 30px rgba(85,4,22,.16);
+}
+html.t-s #ptitle{color:#550416}
+html.t-s #partist{color:rgba(85,4,22,.58)}
+html.t-s #pbar{color:rgba(85,4,22,.58)}
+html.t-s #pdisc{background:conic-gradient(from 0deg,#c42759,#550416,#d8d6d7,#c42759)}
+html.t-s .pb{background:linear-gradient(150deg,#d42c62,#c42759 60%,#ab1f4c);color:#fff;box-shadow:-3px -3px 8px rgba(255,255,255,.6),5px 7px 14px rgba(196,39,89,.28)}
+html.t-s .pc{color:#550416;background:rgba(85,4,22,.05);box-shadow:inset 2px 2px 5px rgba(85,4,22,.08),inset -2px -2px 5px rgba(255,255,255,.85)}
+html.t-s #plist{border-top-color:rgba(85,4,22,.08)}
+html.t-s .sitem{color:#550416}
+html.t-s .sitem.cur{background:rgba(85,4,22,.05);box-shadow:inset 2px 2px 6px rgba(85,4,22,.07),inset -2px -2px 6px rgba(255,255,255,.8)}
+html.t-s .sitem.cur .sn{color:#c42759}
+html.t-s .sn,html.t-s .st i,html.t-s .ss{color:rgba(85,4,22,.55)}
+html.t-s .chev{color:rgba(196,39,89,.55)}
+html.t-s input[type=range]::-webkit-slider-runnable-track{background:rgba(85,4,22,.14)}
+html.t-s input[type=range]::-webkit-slider-thumb{background:linear-gradient(150deg,#d42c62,#c42759);box-shadow:-2px -2px 5px rgba(255,255,255,.75),2px 3px 6px rgba(196,39,89,.35)}
+
+/* the gate */
+html.t-s .gate-card{
+  background:var(--card-g);
+  border:1px solid rgba(255,255,255,.6);box-shadow:var(--sh-xl);
+}
+html.t-s .gate-card::after{background:linear-gradient(90deg,transparent,rgba(196,39,89,.45),transparent)}
+html.t-s .gate-hd .display{color:#550416}
+html.t-s .gate-card .lede{color:rgba(85,4,22,.66)}
+html.t-s .gate-card .eyebrow{color:rgba(85,4,22,.50)}
+html.t-s .seal{
+  background:linear-gradient(150deg,#d42c62,#c42759 58%,#ab1f4c);color:#fff;
+  box-shadow:-4px -4px 10px rgba(255,255,255,.65),7px 9px 20px rgba(196,39,89,.32);
+}
+html.t-s .field input{
+  background:#e4e2e3;border:1px solid rgba(255,255,255,.45);color:#550416;
+  box-shadow:inset 4px 4px 9px rgba(85,4,22,.15),inset -4px -4px 9px rgba(255,255,255,.95);
+}
+html.t-s .field input::placeholder{color:rgba(85,4,22,.42)}
+html.t-s .field input:focus{
+  background:#e6e4e5;border-color:rgba(196,39,89,.45);
+  box-shadow:inset 3px 3px 8px rgba(85,4,22,.09),inset -3px -3px 8px rgba(255,255,255,.9),0 0 0 4px rgba(196,39,89,.10);
+}
+html.t-s .quote{
+  background:#e4e2e3;border:1px solid rgba(255,255,255,.45);color:#550416;
+  box-shadow:inset 4px 4px 9px rgba(85,4,22,.15),inset -4px -4px 9px rgba(255,255,255,.95);
+}
+html.t-s .quote::before{color:rgba(85,4,22,.25)}
+html.t-s .btn{
+  background:linear-gradient(150deg,#5e0419,#550416);color:#f2f0f1;
+  box-shadow:-4px -4px 10px rgba(255,255,255,.6),7px 10px 22px rgba(85,4,22,.28);
+}
+html.t-s .btn:active{box-shadow:inset 3px 3px 8px rgba(0,0,0,.25),inset -2px -2px 6px rgba(255,255,255,.12)}
+html.t-s .btn-ghost{background:#e6e4e5;border:1px solid rgba(255,255,255,.5);color:#550416;box-shadow:var(--sh-sm)}
+html.t-s .dots i{background:rgba(85,4,22,.14)}
+html.t-s .dots i.on{background:linear-gradient(90deg,#c42759,#a81e48)}
+html.t-s .err{color:#8a1238}
+html.t-s .hint{color:rgba(85,4,22,.58)}
+
+/* the top bar once it goes solid */
+html.t-s .topbar.solid{
+  background:rgba(238,236,237,.94);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);
+  color:#550416;box-shadow:0 1px 0 rgba(255,255,255,.8),0 14px 34px -22px rgba(85,4,22,.45);
+}
+html.t-s .topbar.solid .brandmark{color:rgba(85,4,22,.85)}
+html.t-s .topbar.solid .brandmark .bm{background:linear-gradient(150deg,#d42c62,#c42759 60%,#ab1f4c);color:#fff;box-shadow:0 3px 8px rgba(196,39,89,.28)}
+html.t-s .topbar.solid .avatar,
+html.t-s .topbar.solid .theme-btn{
+  background:#eae8e9;border:1px solid rgba(255,255,255,.6);color:#550416;
+  box-shadow:-3px -3px 7px rgba(255,255,255,.85),4px 5px 12px rgba(85,4,22,.12);
+}
+
+/* hero accents over the photo */
+html.t-s .hero__img::before{background:radial-gradient(80% 58% at 18% 104%,rgba(196,39,89,.08),transparent 62%)}
+html.t-s:not([data-theme="dark"]) .hero__img img{filter:grayscale(.97) sepia(.08) contrast(1.14) brightness(.94)}
+html.t-s:not([data-theme="dark"]) .hero__img::after{background:var(--veil)}
+html.t-s .cue::after{background:linear-gradient(180deg,transparent,#c42759)}
+
+html.t-s .hero__eyebrow{color:rgba(255,255,255,.84)}
+html.t-s .hero__eyebrow::before{background:#c42759;box-shadow:0 0 0 5px rgba(196,39,89,.22),0 0 20px 4px rgba(196,39,89,.35)}
+
+/* "My All": the gradient rebuilt from his own palette */
+html.t-s:not([data-theme="dark"]) .hero__hi em{
+  background:linear-gradient(100deg,#ffffff 0%,#efeceb 26%,#d8d6d7 52%,#c42759 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 4px 16px rgba(196,39,89,.22));
+}
+html.t-s:not([data-theme="dark"]) .hero__hi{text-shadow:0 2px 24px rgba(28,20,24,.45)}
+html.t-s:not([data-theme="dark"]) .hero__title{color:rgba(255,255,255,.90)}
+
+/* =====================================================================
+   PASS 3 — his notes: plain off-white ground (no red cast), pure
+   black-and-white photo, tighter and crisper elevation, and a punchy
+   dark red for everything that is not type. Wine #550416 stays on the
+   words only.
+   ===================================================================== */
+html.t-s{
+  --red:#b81f4d; --red-d:#a01a41;
+  --bg:#f1f0ef; --paper:#f1f0ef; --soft:#e9e8e7;
+  --surface:#efeeed; --surface-2:#e9e8e7;
+  --glass:rgba(243,242,241,.94);
+  --card-g:linear-gradient(160deg,#f6f5f4 0%,#f0efee 58%,#ebeae9 100%);
+  --sh-sm:-3px -3px 6px rgba(255,255,255,.95),3px 4px 8px rgba(85,4,22,.11),0 1px 1px rgba(85,4,22,.05),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.70),inset 0 -1px 0 rgba(85,4,22,.07),inset -1px 0 0 rgba(85,4,22,.04);
+  --sh-md:-4px -4px 9px rgba(255,255,255,.96),5px 7px 14px rgba(85,4,22,.12),0 1px 2px rgba(85,4,22,.05),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.70),inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh-lg:-6px -6px 12px rgba(255,255,255,.97),7px 10px 18px rgba(85,4,22,.13),0 2px 3px rgba(85,4,22,.05),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.72),inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh-xl:-8px -8px 16px rgba(255,255,255,.98),10px 14px 26px rgba(85,4,22,.14),0 2px 4px rgba(85,4,22,.06),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(85,4,22,.08),inset -1px 0 0 rgba(85,4,22,.05);
+}
+html.t-s body::before{background:linear-gradient(180deg,#f4f3f2 0%,#f0efee 56%,#eae9e8 100%)}
+html.t-s body::after{background-image:radial-gradient(rgba(85,4,22,.035) 1px,transparent 1px)}
+html.t-s .aurora{background:radial-gradient(circle,rgba(255,255,255,.60),rgba(236,235,234,.28) 55%,transparent 72%);opacity:.55}
+html.t-s .aurora.b{background:radial-gradient(circle,rgba(255,255,255,.42),transparent 70%);opacity:.45}
+html.t-s .sect-band::before{background:linear-gradient(180deg,rgba(241,240,239,0),rgba(237,236,235,.92) 18%,rgba(237,236,235,.92) 82%,rgba(241,240,239,0))}
+
+/* the photo: plain black and white, nothing added */
+html.t-s:not([data-theme="dark"]) .hero__img{background:#e8e7e6}
+html.t-s:not([data-theme="dark"]) .hero__img img{filter:grayscale(1) contrast(1.10) brightness(.97)}
+html.t-s:not([data-theme="dark"]) .hero__img::before{background:radial-gradient(80% 58% at 18% 104%,rgba(255,255,255,.05),transparent 62%)}
+
+/* spacing: tighter between the blocks */
+html.t-s .sect{padding:40px 0 6px}
+html.t-s .sect-hd{margin-bottom:18px}
+html.t-s .tiles{gap:10px}
+html.t-s .mgrid{gap:14px}
+html.t-s .note{padding:24px 22px}
+html.t-s .topbar.solid{background:rgba(243,242,241,.94)}
+html.t-s #dock{background:rgba(243,242,241,.95)}
+html.t-s #player{background:rgba(243,242,241,.96)}
+
+/* the dark punchy red: icons, tiles, buttons, accents — never for words */
+html.t-s .seal{background:linear-gradient(150deg,#c62653,#b81f4d 58%,#a01a41);color:#fff;
+  box-shadow:-4px -4px 10px rgba(255,255,255,.70),6px 8px 18px rgba(184,31,77,.30)}
+html.t-s .topbar.solid .brandmark .bm{background:linear-gradient(150deg,#c62653,#b81f4d 58%,#a01a41);color:#fff;
+  box-shadow:0 3px 8px rgba(184,31,77,.26)}
+html.t-s .envelope .flap{background:linear-gradient(150deg,#c62653,#b81f4d 58%,#a01a41);color:#fff;border:0;
+  box-shadow:-3px -3px 8px rgba(255,255,255,.65),4px 6px 12px rgba(184,31,77,.30)}
+html.t-s .btn{background:linear-gradient(150deg,#c62653,#b81f4d 58%,#a01a41);color:#fff;
+  box-shadow:-4px -4px 10px rgba(255,255,255,.65),6px 9px 20px rgba(184,31,77,.26)}
+html.t-s .secret .btn{background:linear-gradient(150deg,#c62653,#b81f4d 58%,#a01a41);color:#fff;
+  box-shadow:-4px -4px 10px rgba(255,255,255,.65),5px 8px 16px rgba(184,31,77,.24)}
+html.t-s .pb{background:linear-gradient(150deg,#c62653,#b81f4d 60%,#a01a41);color:#fff;
+  box-shadow:-3px -3px 8px rgba(255,255,255,.65),4px 6px 12px rgba(184,31,77,.26)}
+html.t-s #dock button{color:rgba(184,31,77,.60)}
+html.t-s #dock button.on svg{color:#b81f4d}
+html.t-s #dock button.on{color:#550416}
+html.t-s .tile .ic{color:#b81f4d}
+html.t-s .tile .go{color:#b81f4d}
+html.t-s .chev,html.t-s .envelope .chev{color:rgba(184,31,77,.55)}
+html.t-s input[type=range]::-webkit-slider-thumb{background:linear-gradient(150deg,#c62653,#b81f4d);
+  box-shadow:-2px -2px 5px rgba(255,255,255,.80),2px 3px 6px rgba(184,31,77,.32)}
+html.t-s .dots i.on{background:linear-gradient(90deg,#c62653,#a01a41)}
+html.t-s .note::before,html.t-s .sect-hd::after{background:linear-gradient(90deg,#b81f4d,rgba(184,31,77,0))}
+html.t-s .stats::before{background:linear-gradient(90deg,transparent,rgba(184,31,77,.55),transparent)}
+html.t-s .eyebrow::before{background:linear-gradient(90deg,#b81f4d,rgba(184,31,77,.25))}
+html.t-s .hero__eyebrow::before{background:#b81f4d;box-shadow:0 0 0 5px rgba(184,31,77,.20),0 0 20px 4px rgba(184,31,77,.30)}
+html.t-s .letter::first-letter{color:#b81f4d}
+html.t-s .sitem.cur .sn{color:#b81f4d}
+html.t-s #pdisc{background:conic-gradient(from 0deg,#b81f4d,#550416,#e9e8e7,#b81f4d)}
+
+/* PASS 4 — the off-white had gone too pale to hold the cards up: a
+   neutral warm grey ground, cards a clear step lighter, and a tighter
+   shadow that still reads as raised. No red in the ground. */
+html.t-s{
+  --bg:#eceae7; --paper:#eceae7; --soft:#e7e5e2;
+  --surface:#f4f3f1; --surface-2:#e7e5e2;
+  --glass:rgba(246,245,243,.95);
+  --card-g:linear-gradient(160deg,#fbfaf9 0%,#f6f5f3 56%,#f0efec 100%);
+  --sh-sm:-3px -3px 7px rgba(255,255,255,.98),4px 5px 10px rgba(85,4,22,.13),0 1px 1px rgba(85,4,22,.06),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(85,4,22,.09),inset -1px 0 0 rgba(85,4,22,.05);
+  --sh-md:-4px -4px 10px rgba(255,255,255,.98),5px 7px 15px rgba(85,4,22,.14),0 1px 2px rgba(85,4,22,.06),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.78),inset 0 -1px 0 rgba(85,4,22,.10),inset -1px 0 0 rgba(85,4,22,.06);
+  --sh-lg:-6px -6px 14px #fff,8px 11px 22px rgba(85,4,22,.15),0 2px 3px rgba(85,4,22,.06),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(85,4,22,.10),inset -1px 0 0 rgba(85,4,22,.06);
+  --sh-xl:-8px -8px 18px #fff,11px 16px 30px rgba(85,4,22,.16),0 2px 4px rgba(85,4,22,.07),
+          inset 0 1px 0 #fff,inset 1px 0 0 rgba(255,255,255,.82),inset 0 -1px 0 rgba(85,4,22,.10),inset -1px 0 0 rgba(85,4,22,.06);
+  --veil:linear-gradient(180deg,rgba(20,17,19,.82) 0%,rgba(26,22,24,.34) 24%,rgba(20,16,18,.66) 58%,rgba(18,14,16,.90) 86%,#171315 100%);
+}
+html.t-s body::before{background:linear-gradient(180deg,#f0eeeb 0%,#eceae7 56%,#e6e4e1 100%)}
+html.t-s .sect-band::before{background:linear-gradient(180deg,rgba(236,234,231,0),rgba(232,230,227,.92) 18%,rgba(232,230,227,.92) 82%,rgba(236,234,231,0))}
+html.t-s:not([data-theme="dark"]) .hero__img img{filter:grayscale(1) contrast(1.06) brightness(.92)}
+html.t-s .topbar.solid{background:rgba(246,245,243,.95)}
+html.t-s #dock{background:rgba(246,245,243,.96)}
+html.t-s #player{background:rgba(246,245,243,.97)}
+
+/* PASS 5 — hero photo back to its own natural colour, neutral scrim only */
+html.t-s:not([data-theme="dark"]) .hero__img img{filter:none}
+html.t-s:not([data-theme="dark"]) .hero__img::after{background:linear-gradient(180deg,rgba(20,20,20,.72) 0%,rgba(20,20,20,.26) 26%,rgba(20,20,20,.56) 58%,rgba(20,20,20,.84) 78%,#e6e4e1 100%)}
+html.t-s:not([data-theme="dark"]) .shot .cap{background:linear-gradient(180deg,rgba(20,20,20,0),rgba(20,20,20,.86))}
 
 </style>
 </head>
