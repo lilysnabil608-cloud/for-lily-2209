@@ -1846,6 +1846,30 @@ function silentWav(){
 function unlockAudio(){
   try{audio.loop=false;audio.src=silentWav();songSrcSet=false;var p=audio.play();if(p&&p.catch)p.catch(function(){});}catch(e){}
 }
+/* the first song starts the moment the gate opens. The tap on Unlock is the
+   gesture that lets a phone play sound, so it is tried right there; if the
+   file is still coming it plays the instant it arrives. */
+var autoWant=false;
+function startOnOpen(){
+  if(!SONGS.length)return;
+  if(songSrcSet&&!audio.paused)return;
+  autoWant=true;
+  var s=SONGS[cur];
+  if(s&&s.state==='ready'){
+    audio.loop=SONGS.length===1;
+    audio.src=s.url;songSrcSet=true;
+    var p=audio.play();if(p&&p.catch)p.catch(function(){setPlayUi();});
+    setPlayUi();
+  }else{
+    playIndex(cur);
+  }
+}
+function stopAuto(){
+  if(!autoWant)return;
+  autoWant=false;
+  try{audio.pause();audio.currentTime=0;}catch(e){}
+  setPlayUi();
+}
 
 $('em').addEventListener('keydown',function(e){if(e.key==='Enter')$('pw').focus();});
 $('pw').addEventListener('keydown',function(e){if(e.key==='Enter')$('go1').click();});
@@ -1873,6 +1897,7 @@ $('go1').onclick=async function(){
 $('go2').onclick=async function(){
   var w=$('sw').value.trim();if(!w)return;
   var b=$('go2');b.disabled=true;b.textContent='…';$('e2').textContent='';
+  startOnOpen();
   try{
     var r=await run('guess',TOKEN,w);
     if(r.expired){step(1);$('e1').textContent='That took too long. Start again.';}
@@ -1885,6 +1910,7 @@ $('go2').onclick=async function(){
     }else{
       $('e2').textContent=r.msg||'Not quite. Try again.';
       $('hint').textContent=r.hint?('Hint · '+r.hint):'';
+      stopAuto();
       shake('s2');
     }
   }catch(e){$('e2').textContent='Something went wrong. Please try again.';}
@@ -1900,6 +1926,7 @@ function enterApp(d){
   setTimeout(function(){$('gate').style.display='none';},950);
   $('app').classList.add('on');
   show('home');
+  if(!songSrcSet||audio.paused)startOnOpen();
   setTimeout(function(){
     if(daysNode)countUp(daysNode,daysTarget);
     observeReveals();
@@ -2018,6 +2045,7 @@ function initSongs(){
     SONGS=list.map(function(s){return {id:s.id,title:s.title||'Song',artist:s.artist||'',url:null,data:null,state:'wait',p:null,fb:false};});
     $('player').classList.add('show');
     cur=0;setMeta();renderList();
+    ensureSong(0); /* fetch the first song now so it can start as the gate opens */
   }).catch(function(){});
 }
 function setupMediaSession(){
